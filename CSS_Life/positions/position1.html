@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+.main{
+    width:500px;
+    height:250px;
+    border:2px solid black;
+    position:relative;
+}
+
+.box{
+    width:80px;
+    height:40px;
+    border:2px solid black;
+    background:white;
+    text-align:center;
+    line-height:40px;
+    position:absolute;
+}
+
+/* Top Right */
+#box-1{
+    top:0;
+    right:0;
+}
+
+/* Bottom Right */
+#box-2{
+    bottom:0;
+    right:0;
+}
+
+/* Top Left */
+#box-3{
+    top:0;
+    left:0;
+}
+
+/* Bottom Left */
+#box-4{
+    bottom:0;
+    left:0;
+}
+</style>
+</head>
+
+<body>
+
+<div class="main">
+    <div class="box" id="box-3">3</div>
+    <div class="box" id="box-1">1</div>
+    <div class="box" id="box-4">4</div>
+    <div class="box" id="box-2">2</div>
+</div>
+
+</body>
+</html>
